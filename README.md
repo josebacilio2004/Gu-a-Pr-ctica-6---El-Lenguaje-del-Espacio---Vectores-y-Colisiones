@@ -1,0 +1,1 @@
+# Gu-a-Pr-ctica-6---El-Lenguaje-del-Espacio---Vectores-y-Colisiones
